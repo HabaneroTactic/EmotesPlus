@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "emotes-plus",
+  "version": "${version}",
+  "name": "Emotes++",
+  "description": "The Hypixel MVP++ chat emotes without MVP++, plus your own.",
+  "authors": ["HabaneroTactic"],
+  "license": "LicenseRef-All-Rights-Reserved",
+  "icon": "assets/emotes-plus/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["io.github.habanerotactic.emotesplus.EmotesPlus"],
+    "modmenu": ["io.github.habanerotactic.emotesplus.ModMenuIntegration"]
+  },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "fabric-api": "*" },
+  "suggests": { "modmenu": "*" }
+}

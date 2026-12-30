@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1, "id": "emotes-plus-selftest", "version": "1.0.0", "name": "Emotes++ Self Test", "environment": "client",
+  "entrypoints": { "client": ["io.github.habanerotactic.emotesplus.selftest.SelfTest"] },
+  "mixins": ["emotes-plus-selftest.mixins.json"],
+  "depends": { "emotes-plus": "*" }
+}
