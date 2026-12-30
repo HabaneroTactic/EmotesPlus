@@ -8,6 +8,10 @@ I made it because I'm broke and couldn't find a mod that does this on newer vers
 
 This mod is unofficial and isn't affiliated with or endorsed by Hypixel. Their allowed mods page doesn't mention emote mods either way, so use it at your own risk.
 
+## Download
+
+Get the jar from [Releases](https://github.com/HabaneroTactic/EmotesPlus/releases/latest) and put it in your mods folder. It's for Minecraft 26.2 and needs [Fabric](https://fabricmc.net/use/) and [Fabric API](https://modrinth.com/mod/fabric-api). Mod Menu is optional.
+
 ## How to use
 
 - Type a code in chat, like `<3`, `:shrug:` or `o/`. It also works in `/msg`, `/r`, `/pc`, `/gc` and the other chat commands.
@@ -25,7 +29,7 @@ This mod is unofficial and isn't affiliated with or endorsed by Hypixel. Their a
 
 ## Building
 
-It's for Minecraft 26.2 and needs Fabric API. Mod Menu is optional. There's no download yet, so you have to build it, which needs JDK 25.
+If you'd rather build it yourself, you need JDK 25.
 
 ```bash
 ./gradlew build
